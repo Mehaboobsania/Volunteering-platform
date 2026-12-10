@@ -1,0 +1,48 @@
+.suggest-page {
+  background: linear-gradient(135deg, #00b4db, #0083b0);
+  min-height: 100vh;
+  padding: 3rem 2rem;
+  color: #fff;
+  text-align: center;
+}
+
+.suggest-card {
+  background: #fff;
+  color: #333;
+  border-radius: 20px;
+  padding: 2rem;
+  max-width: 600px;
+  margin: auto;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.suggest-form input,
+.suggest-form textarea {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.image-preview img {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  margin: 5px;
+  object-fit: cover;
+}
+
+.suggest-btn {
+  background: #0077b6;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.suggest-btn:hover {
+  background: #005f87;
+}

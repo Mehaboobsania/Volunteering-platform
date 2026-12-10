@@ -1,0 +1,401 @@
+.cleanup-page {
+  background-color: #f9fafc;
+  min-height: 100vh;
+  padding: 40px 20px;
+  font-family: "Inter", sans-serif;
+  text-align: center;
+  color: #333;
+}
+
+.main-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #3b82f6;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #6b7280;
+  font-size: 15px;
+  margin-bottom: 40px;
+}
+
+.subheading {
+  text-align: left;
+  max-width: 1100px;
+  margin: 0 auto 20px auto;
+  font-size: 18px;
+  color: #1f2937;
+  font-weight: 500;
+}
+
+.events-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.event-card {
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  width: 330px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.image-container {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+}
+
+.event-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.event-card:hover .event-image {
+  transform: scale(1.03);
+}
+
+.volunteer-tag {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background-color: #ef4444;
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.event-info {
+  text-align: left;
+  padding: 16px 20px;
+}
+
+.event-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #1f2937;
+}
+
+.event-details,
+.event-location {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.progress-container {
+  margin-top: 12px;
+}
+
+.progress-label {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.progress-bar {
+  background-color: #e5e7eb;
+  border-radius: 4px;
+  height: 6px;
+  margin-top: 4px;
+  position: relative;
+}
+
+.progress-fill {
+  background-color: #3b82f6;
+  height: 6px;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.progress-stats {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 4px;
+  text-align: right;
+}
+
+.join-btn {
+  margin-top: 12px;
+  width: 100%;
+  background-color: #2563eb;
+  color: white;
+  font-weight: 500;
+  border: none;
+  padding: 8px 0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.join-btn:hover {
+  background-color: #1e40af;
+}
+.cleanup-page {
+  background-color: #f9fafc;
+  min-height: 100vh;
+  padding: 40px 20px;
+  font-family: "Inter", sans-serif;
+  text-align: center;
+  color: #333;
+}
+
+.main-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #3b82f6;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #6b7280;
+  font-size: 15px;
+  margin-bottom: 40px;
+}
+
+.subheading {
+  text-align: left;
+  max-width: 1100px;
+  margin: 0 auto 20px auto;
+  font-size: 18px;
+  color: #1f2937;
+  font-weight: 500;
+}
+
+.events-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  max-width: 1100px;
+  margin: 0 auto 60px;
+}
+
+.event-card {
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  width: 330px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.image-container {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+}
+
+.event-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.volunteer-tag {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background-color: #ef4444;
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.event-info {
+  text-align: left;
+  padding: 16px 20px;
+}
+
+.event-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #1f2937;
+}
+
+.event-details,
+.event-location {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.progress-container {
+  margin-top: 12px;
+}
+
+.progress-label {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.progress-bar {
+  background-color: #e5e7eb;
+  border-radius: 4px;
+  height: 6px;
+  margin-top: 4px;
+}
+
+.progress-fill {
+  background-color: #3b82f6;
+  height: 6px;
+  border-radius: 4px;
+}
+
+.progress-stats {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 4px;
+  text-align: right;
+}
+
+.join-btn {
+  margin-top: 12px;
+  width: 100%;
+  background-color: #2563eb;
+  color: white;
+  font-weight: 500;
+  border: none;
+  padding: 8px 0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.join-btn:hover {
+  background-color: #1e40af;
+}
+
+/* ----- Leaderboard and Badges Section ----- */
+
+.leaderboard-section {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto 60px;
+}
+
+.volunteers-card,
+.badges-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  width: 340px;
+  text-align: left;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #3b82f6;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.volunteer-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.rank {
+  font-weight: 600;
+  color: #6b7280;
+  margin-right: 10px;
+}
+
+.volunteer-info {
+  flex: 1;
+}
+
+.volunteer-info p {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.badge-tag {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 10px;
+  color: white;
+}
+
+.badge-tag.ecowarrior {
+  background-color: #facc15;
+  color: #333;
+}
+
+.badge-tag.wavesaver {
+  background-color: #60a5fa;
+}
+
+.badge-tag.greenguardian {
+  background-color: #34d399;
+}
+
+.badge-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.badge-item {
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+
+.badge-item strong {
+  display: block;
+  color: #111827;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.badge-item p {
+  font-size: 12px;
+  color: #4b5563;
+}
+
+.more-badges {
+  background-color: #2563eb !important;
+  color: white;
+  text-align: center;
+}
+
+.more-badges p {
+  color: #dbeafe;
+}
